@@ -37,5 +37,4 @@ Explore my projects: [GitHub Repositories](https://github.com/saladhassan)
 
 To become a skilled Rust Web3 developer by building practical projects, understanding blockchain technology, and contributing to the decentralized ecosystem.
 
-**Learning. Building. Improving. One project at a time.**
 
